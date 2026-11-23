@@ -124,4 +124,4 @@ One thing to keep in mind is that the Learning player only improves during a sin
 
 Enjoy the game, and may your diagonals always be complete!
 
-Made by **Dan Nirel** and **Dvir** (You can search up DanoGameLab, it's really cool!):)
+Made by **Dan Nirel** and **Dvir** (You can search up DanoGameLab, it's really cool!) **:)**
